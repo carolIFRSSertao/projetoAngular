@@ -2,6 +2,7 @@ import { Component, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 @Component({
+  standalone: true,
   imports: [RouterLink],
   selector: 'app-menu-item',
   styleUrl: './menu-item.css',

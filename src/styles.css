@@ -5,22 +5,28 @@ body{
     color: white;
 }
 
-@layer components{
-    .btn{
+
+@layer components {
+    .btn {
         @apply inline-flex justify-center items-center;
-        @aplly px-4 py-2 roudend-lg
+        @apply px-4 py-2 rounded-lg;
     }
-    .btn-primary{
-        @apply bg-purple-500 text-white hover:bg-purple-500;
+
+    .btn-primary {
+        @apply bg-purple-500 text-white hover:bg-purple-600;
     }
-    .btn-secondary{
+
+    .btn-secondary {
         @apply bg-zinc-500 text-white hover:bg-zinc-700;
     }
-    .btn-danger{
+
+    .btn-danger {
         @apply bg-red-500 text-white hover:bg-red-700;
     }
-    .input{
-        @apply border border-zinc-800 roudend-lg px-4 py-2;
+
+    .input {
+        @apply border border-zinc-800 rounded-lg px-4 py-2;
         @apply outline-none focus:border-purple-500;
     }
 }
+

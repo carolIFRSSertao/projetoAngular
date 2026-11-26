@@ -1,7 +1,6 @@
 import { Injectable, Service, signal } from '@angular/core';
 import { Tarefa } from '../components/shared/model/tarefa.entity';
 
-@Service()
 @Injectable({
     providedIn:'root',
 })
